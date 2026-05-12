@@ -1,13 +1,11 @@
 <h1 align="center">Hi 👋, I'm Rafael Parisi</h1>
 <h3 align="center">A Devops SRE from Brazil</h3>
 
-- 🔭 I’m currently working on **SRE | Stone**
+- 🔭 I’m currently working on **SRE | C6Bank**
 
-- 🌱 I’m currently learning **Kubernetes, AWS, Monitoring**
+- 🌱 I’m currently learning **Kubernetes, AWS, Monitoring, AI**
 
 - 👯 I’m looking to collaborate on **Open Source Devops Tools**
-
-- 💬 Ask me about **Linux, Nginx, Apache, Docker**
 
 - 📫 How to reach me **rafael.parisi@live.com**
 
